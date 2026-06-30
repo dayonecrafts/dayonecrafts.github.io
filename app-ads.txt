@@ -1,2 +1,1 @@
-sample
-google.com, pub-xxxx...
+
